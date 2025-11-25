@@ -1,0 +1,20 @@
+{
+  "name": "prodiate",
+  "version": "1.0.0",
+  "description": "A **Single-page web app** that helps those who suffer from ADHD tackle personal-finance challenges:",
+  "homepage": "https://github.com/walshstephenc/prodiate#readme",
+  "bugs": {
+    "url": "https://github.com/walshstephenc/prodiate/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/walshstephenc/prodiate.git"
+  },
+  "license": "ISC",
+  "author": "Stephen",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

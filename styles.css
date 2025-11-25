@@ -1,0 +1,73 @@
+/* === Global === */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0 auto;
+    max-width: 1200px;
+    padding: 20px;
+    background-image: url('/asssets/logo_prodiate.png');
+}
+
+h1, h2, h3 {
+    color: #FFD700;
+}
+
+/* === Layout === */
+.section {
+    margin-bottom: 40px;
+    padding: 20px;
+    background: #008080;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, .1);
+}
+
+/* --- Form Elements === */
+input, select, button {
+    padding: 10px;
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+button {
+    background: #FFD700;
+    color: #008080;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #008080;
+}
+
+/* === Lists === */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #008080;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* === Special === */
+.timer {
+    color: gold;
+    font-weight: bold;
+}
+
+canvas {
+    max-width: 100%;
+}
+
+.disclaimer {
+    font-style: italic;
+    color: #FFD700;
+    border-top: 1px solid #008080;
+    padding-top: 10px;
+}

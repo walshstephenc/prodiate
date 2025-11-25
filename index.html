@@ -1,0 +1,84 @@
+<DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="content=width=device-width, initial-scale=1.0">
+        <meta name="author" content="Stephen Walsh (Prodiate)">
+        <meta name="keywords" content="ADHD, financial burder, budgeting, budget, focus, savings, impulsive, impulse, money">
+        <meta name="description" content="Budgeting and financing planner for ADHD, for those that cannot focus, and lives overwhelmed one day at a time. You don't have to.">
+        <meta name="robots" content="follow, index">
+        <title>Prodiate- ADHD Finance Helper</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    </head>
+    <body>
+        <h1>Prodiate - The Finance Planner</h1>
+        <p>This website provides tools to help manage personal finance challenges for those who cannot stay focus, feel overwhelmed with everyday job and tasks, particular for those who suffer from ADHD (Attention Deficit Hyperactive Disorder). This site is not affiliated with any medical Doctors, Physicians, pediatrics, nor does it give any medical advice for we are not med school graduates or licensed physicians. This site is for those who are diagnosed or not. All data stays in your browser.</p>
+
+        <!-- === Budget Tracker === -->
+         <div class="section" id="budget-section">
+            <h2>Friendly Budget Tracker</h2>
+            <p>Track expenses visually with categories.</p>
+            <input type="text" id="expense-desc" placeholder="Description">
+            <input type="number" id="expense-amount" placeholder="Amount">
+            <select id="expense-category">
+                <option value="Bills">Bills</option>
+                <option value="Groceries">Groceries</option>
+                <option value="Activities">Activities</option>
+                <option value="Savings">Savings</option>
+                <option value="Investments">Investments</option>
+                <option value="Long-Term-Goal">Long Term Goal</option>
+                <option value="Other">Other</option>
+            </select>
+            <button onClick="addExpense()">Add Expense</button>
+            <ul id="expense-list"></ul>
+            <canvas id="budgetChart" width="400" height="400"></canvas>
+         </div>
+
+         <!-- === Impulse Wishlist === -->
+          <div class="section" id="impulse-section">
+            <h2>Impulse Control Wishlist</h2>
+            <p>Add items and wait 24 hours before deciding.</p>
+            <input type="text" id="item-name" placeholder="Item Name">
+            <input type="number" id="item-price" placeholder="price">
+            <button onClick="addToWishlist()">Add to Wishlist</button>
+            <ul id="wishlist"></ul>
+          </div>
+
+          <!-- === Task Breaker === -->
+           <div class="section" id="task-section">
+                <h2>Financial Task Breaker</h2>
+                <p>Break big tasks into micro-steps and earn points.</p>
+                <input type="text" id="task-name" placeholder="Big Task (e.g., Review Bills)">
+                <button onClick="addTask()">Add Task</button>
+                <ul id="task-list"></ul>
+                <p>Points Earned: <span id="points">0</span></p>
+           </div>
+
+           <!-- === Mood Tracker === -->
+            <div class="section" id="anxiety-section">
+                <h2>Financial Mood Tracker</h2>
+                <p>Log how you feel about money (1-10).</p>
+                <input type="number" id="mood-rating" min="1" max="10" placeholder="Mood Rating">
+                <input type="text" id="mood-note" placeholder="Note">
+                <button onClick="logMood()">Log Mood</button>
+                <ul id="mood-log"></ul>
+            </div>
+
+            <!-- === Tips === -->
+             <div class="section">
+                <h2>Additional Tips</h2>
+                <ul>
+                    <li>Automate bill payments in your bank app.</li>
+                    <li>Use clearly labeled accounts (Bills, Fun, Emergency).</li>
+                    <li>Seek an ADHD-aware financial therapist if needed.</li>
+                </ul>
+             </div>
+
+             <p class="disclaimer">
+                This is for informational purposes only. For medical advice or diagnosis, consult a professional.
+             </p>
+
+             <script src="script.js"></script>
+    </body>
+</html>
